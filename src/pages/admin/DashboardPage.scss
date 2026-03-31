@@ -1,0 +1,42 @@
+.pageTitle {
+  font-family: "Playfair Display", serif;
+  font-size: 1.75rem;
+}
+
+.statCard {
+  transition: transform 200ms ease, box-shadow 200ms ease;
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--mantine-shadow-md);
+  }
+}
+
+.statIcon {
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: var(--mantine-radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &[data-color="violet"] { background: var(--mantine-color-violet-1); color: var(--mantine-color-violet-7); }
+  &[data-color="blue"]   { background: var(--mantine-color-blue-1);   color: var(--mantine-color-blue-7); }
+  &[data-color="teal"]   { background: var(--mantine-color-teal-1);   color: var(--mantine-color-teal-7); }
+  &[data-color="orange"] { background: var(--mantine-color-orange-1); color: var(--mantine-color-orange-7); }
+
+  @media (prefers-color-scheme: dark) {
+    &[data-color="violet"] { background: var(--mantine-color-violet-9); color: var(--mantine-color-violet-3); }
+    &[data-color="blue"]   { background: var(--mantine-color-blue-9);   color: var(--mantine-color-blue-3); }
+    &[data-color="teal"]   { background: var(--mantine-color-teal-9);   color: var(--mantine-color-teal-3); }
+    &[data-color="orange"] { background: var(--mantine-color-orange-9); color: var(--mantine-color-orange-3); }
+  }
+}
+
+.statValue {
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.sectionTitle {
+  font-family: "Playfair Display", serif;
+}

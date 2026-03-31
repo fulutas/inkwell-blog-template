@@ -1,0 +1,26 @@
+.root {
+  min-height: 100vh;
+  background: light-dark(
+    linear-gradient(135deg, #f0f9ff 0%, #faf5ff 100%),
+    linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%)
+  );
+}
+
+.card {
+  box-shadow: var(--mantine-shadow-xl);
+}
+
+.logoIcon {
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 1rem;
+  background: linear-gradient(135deg, var(--mantine-color-violet-5), var(--mantine-color-indigo-6));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.title {
+  font-family: "Playfair Display", serif;
+}

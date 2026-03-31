@@ -1,0 +1,53 @@
+.header {
+  backdrop-filter: blur(12px);
+  background: light-dark(rgba(255,255,255,0.85), rgba(26,27,30,0.85));
+  border-bottom: 1px solid light-dark(var(--mantine-color-gray-2), var(--mantine-color-dark-6));
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  color: inherit;
+}
+
+.logoText {
+  font-family: "Playfair Display", serif;
+}
+
+.navLink {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: light-dark(var(--mantine-color-gray-7), var(--mantine-color-gray-3));
+  text-decoration: none;
+  transition: color 200ms ease;
+  position: relative;
+
+  &::after {
+    content: "";
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: var(--mantine-color-violet-6);
+    transform: scaleX(0);
+    transition: transform 200ms ease;
+    border-radius: 2px;
+  }
+
+  &:hover {
+    color: light-dark(var(--mantine-color-gray-9), white);
+    text-decoration: none;
+
+    &::after {
+      transform: scaleX(1);
+    }
+  }
+
+  &[data-active] {
+    color: var(--mantine-color-violet-6);
+    &::after { transform: scaleX(1); }
+  }
+}

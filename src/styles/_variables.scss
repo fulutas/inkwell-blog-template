@@ -1,0 +1,8 @@
+$font-display: "Playfair Display", Georgia, serif;
+$font-body: "DM Sans", system-ui, sans-serif;
+
+$transition-base: 200ms ease;
+$transition-smooth: 350ms cubic-bezier(0.4, 0, 0.2, 1);
+
+$hero-gradient-light: linear-gradient(135deg, #fefce8 0%, #f0f9ff 50%, #faf5ff 100%);
+$hero-gradient-dark: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #0f172a 100%);
